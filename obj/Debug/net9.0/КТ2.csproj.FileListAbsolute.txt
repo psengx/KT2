@@ -1,0 +1,15 @@
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\bin\Debug\net9.0\КТ2.exe
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\bin\Debug\net9.0\КТ2.deps.json
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\bin\Debug\net9.0\КТ2.runtimeconfig.json
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\bin\Debug\net9.0\КТ2.dll
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\bin\Debug\net9.0\КТ2.pdb
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\obj\Debug\net9.0\КТ2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\obj\Debug\net9.0\КТ2.AssemblyInfoInputs.cache
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\obj\Debug\net9.0\КТ2.AssemblyInfo.cs
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\obj\Debug\net9.0\КТ2.csproj.CoreCompileInputs.cache
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\obj\Debug\net9.0\КТ2.sourcelink.json
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\obj\Debug\net9.0\КТ2.dll
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\obj\Debug\net9.0\refint\КТ2.dll
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\obj\Debug\net9.0\КТ2.pdb
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\obj\Debug\net9.0\КТ2.genruntimeconfig.cache
+C:\Users\psengx\Documents\ithube\proghub\csharp\КТ2\obj\Debug\net9.0\ref\КТ2.dll
